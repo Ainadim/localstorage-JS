@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <main class="mx-20 bg-slate-300">
+        <h2 class="text-4xl font-bold mb-5">This is a Shopping cart</h2>
+        <div>
+            <form action="">
+                <p>Item Name</p>
+                <input class="border m-2" type="text" name="" id="item-name">
+                <p>Quantity</p>
+                <input class="border m-2" type="number" name="" id="quantity">
+            </form>
+
+        </div>
+        <button id="add-to-cart" class="btn btn-primary border p-2 bg-slate-500 m-2 rounded-sm text-white">Add to cart</button>
+    </main>
+    <section class="mx-20 py-10 text-xl">
+        <ul id="item-list"></ul>
+    </section>
+</body>
+
+<script src="test.js"></script>
+
+</html>
